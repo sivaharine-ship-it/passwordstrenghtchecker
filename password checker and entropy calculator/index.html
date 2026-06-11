@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Password Entropy Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator-container">
+        <header>
+            <h1>Entropy Dashboard</h1>
+            <p>Cryptographic Strength Security Analytics</p>
+        </header>
+
+        <main class="workspace">
+            <div class="input-wrapper">
+                <input type="text" id="passwordInput" placeholder="Enter target password payload..." autocomplete="off">
+                <button id="generateBtn">Generate Secure</button>
+            </div>
+
+            <div class="metrics-grid">
+                <div class="metric-card primary-focus">
+                    <h3>Entropy Metric</h3>
+                    <div class="value-display"><span id="entropyValue">0</span><span class="unit"> Bits</span></div>
+                    <div class="progress-bar-container">
+                        <div id="strengthProgress" class="progress-bar"></div>
+                    </div>
+                    <p id="securityStatus">NO PAYLOAD</p>
+                </div>
+
+                <div class="analytics-side">
+                    <div class="metric-card sub-widget">
+                        <h3>Pool Size (Pool Elements)</h3>
+                        <p id="poolSizeDisplay">0</p>
+                    </div>
+                    <div class="metric-card sub-widget">
+                        <h3>Brute-Force Crack Time</h3>
+                        <p id="crackTimeDisplay">Instant</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="criteria-checker">
+                <div class="criterion" id="critLength"><span></span> At least 8 Characters</div>
+                <div class="criterion" id="critUpper"><span></span> Uppercase Letters (A-Z)</div>
+                <div class="criterion" id="critLower"><span></span> Lowercase Letters (a-z)</div>
+                <div class="criterion" id="critNumber"><span></span> Numeric Digits (0-9)</div>
+                <div class="criterion" id="critSpecial"><span></span> Special Symbols (!@#$)</div>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
